@@ -1,0 +1,24 @@
+[
+    {
+        "username": "admin",
+        "email": "admin@example.com",
+        "name": "Administrator",
+        "role": "admin",
+        "is_active": true,
+        "id": "16989198-e0f6-40d8-9ce2-3a4cbfa8a964",
+        "created_at": "2026-04-23T16:14:39.629608",
+        "updated_at": "2026-04-23T16:14:39.894717",
+        "password_hash": "$2b$12$Cpc6YL0mNuAHoGgDjrhVse8DHNvGyxhlM1iTXM3498hCNc1Y6nTIG"
+    },
+    {
+        "username": "oussama",
+        "email": "oussama@example.com",
+        "name": "oussama essalehy",
+        "role": "user",
+        "is_active": true,
+        "id": "c70a4358-0a95-4422-a9b1-f3eb4b1207d3",
+        "created_at": "2026-04-23T16:19:42.669777",
+        "updated_at": "2026-04-23T16:19:43.248279",
+        "password_hash": "$2b$12$Alhhk/PWrrvKcyLfNaGdCe/AhI/FWGSvjZ8VA.j1CL9jdQ5ytW8lK"
+    }
+]

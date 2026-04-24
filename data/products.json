@@ -1,0 +1,112 @@
+[
+    {
+        "name": "Laptop Pro 15",
+        "category": "Electronics",
+        "price": 1200.0,
+        "stock": 10,
+        "created_by": "16989198-e0f6-40d8-9ce2-3a4cbfa8a964",
+        "status": "available",
+        "id": "98bf7fc2-b41c-474f-a25d-b7ad534e1066",
+        "created_at": "2026-04-23T16:16:25.390590",
+        "updated_at": "2026-04-23T16:16:25.390743"
+    },
+    {
+        "name": "Smartphone X",
+        "category": "Electronics",
+        "price": 800.0,
+        "stock": 25,
+        "created_by": "16989198-e0f6-40d8-9ce2-3a4cbfa8a964",
+        "status": "available",
+        "id": "5d556bb5-6d3c-4200-98ad-912609a205b4",
+        "created_at": "2026-04-23T16:16:25.391752",
+        "updated_at": "2026-04-23T16:16:25.414590"
+    },
+    {
+        "name": "Wireless Headphones",
+        "category": "Accessories",
+        "price": 150.0,
+        "stock": 50,
+        "created_by": "16989198-e0f6-40d8-9ce2-3a4cbfa8a964",
+        "status": "available",
+        "id": "42b73edf-6150-4321-99d5-00243cb74ffe",
+        "created_at": "2026-04-23T16:16:25.415316",
+        "updated_at": "2026-04-23T16:16:25.430093"
+    },
+    {
+        "name": "Office Chair",
+        "category": "Furniture",
+        "price": 200.0,
+        "stock": 15,
+        "created_by": "16989198-e0f6-40d8-9ce2-3a4cbfa8a964",
+        "status": "available",
+        "id": "70a03567-182e-4d37-8a57-1e4f1c472554",
+        "created_at": "2026-04-23T16:16:25.430917",
+        "updated_at": "2026-04-23T16:16:25.442909"
+    },
+    {
+        "name": "Mechanical Keyboard",
+        "category": "Accessories",
+        "price": 120.0,
+        "stock": 30,
+        "created_by": "16989198-e0f6-40d8-9ce2-3a4cbfa8a964",
+        "status": "available",
+        "id": "9ea66cbd-6ddf-418a-afdb-835d27136743",
+        "created_at": "2026-04-23T16:16:25.443640",
+        "updated_at": "2026-04-23T16:16:25.456489"
+    },
+    {
+        "name": "Monitor 27 inch",
+        "category": "Electronics",
+        "price": 300.0,
+        "stock": 12,
+        "created_by": "16989198-e0f6-40d8-9ce2-3a4cbfa8a964",
+        "status": "available",
+        "id": "e3dfd6bd-078c-4e14-b4fe-1c73ed4ed715",
+        "created_at": "2026-04-23T16:16:25.457745",
+        "updated_at": "2026-04-23T16:16:25.474993"
+    },
+    {
+        "name": "USB-C Hub",
+        "category": "Accessories",
+        "price": 45.0,
+        "stock": 100,
+        "created_by": "16989198-e0f6-40d8-9ce2-3a4cbfa8a964",
+        "status": "available",
+        "id": "45b24107-e70a-4d7c-a1f4-6be023b09ad9",
+        "created_at": "2026-04-23T16:16:25.476576",
+        "updated_at": "2026-04-23T16:16:25.494278"
+    },
+    {
+        "name": "Desk Lamp",
+        "category": "Furniture",
+        "price": 35.0,
+        "stock": 40,
+        "created_by": "16989198-e0f6-40d8-9ce2-3a4cbfa8a964",
+        "status": "available",
+        "id": "f6ae7a8f-38b6-424a-adc8-9c58eafefcfc",
+        "created_at": "2026-04-23T16:16:25.495570",
+        "updated_at": "2026-04-23T16:16:25.512693"
+    },
+    {
+        "name": "Coffee Maker",
+        "category": "Appliances",
+        "price": 80.0,
+        "stock": 20,
+        "created_by": "16989198-e0f6-40d8-9ce2-3a4cbfa8a964",
+        "status": "available",
+        "id": "e940b948-6d1d-4e6a-8841-9016dd5d1069",
+        "created_at": "2026-04-23T16:16:25.514073",
+        "updated_at": "2026-04-23T16:16:25.531441"
+    },
+    {
+        "name": "Backpack",
+        "category": "Accessories",
+        "price": 60.0,
+        "stock": 60,
+        "created_by": "16989198-e0f6-40d8-9ce2-3a4cbfa8a964",
+        "status": "available",
+        "id": "d9ffc45c-eb77-48a3-af38-377c2349e647",
+        "created_at": "2026-04-23T16:16:25.532808",
+        "updated_at": "2026-04-23T16:16:25.551101"
+    }
+]

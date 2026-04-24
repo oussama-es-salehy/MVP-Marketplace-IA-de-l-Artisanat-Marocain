@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login / Register - AI Product Management</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+</head>
+
+<body class="min-h-screen bg-stone-50 flex items-center justify-center p-4">
+
+    <!-- Main Container -->
+    <div class="relative w-full max-w-md">
+        <div class="bg-white rounded-lg border border-stone-200 shadow-lg p-8">
+
+            <!-- Header -->
+            <div class="text-center mb-8">
+                <div class="mx-auto w-12 h-12 bg-black rounded-lg flex items-center justify-center mb-4">
+                    <i class="fas fa-tasks text-white text-xl"></i>
+                </div>
+                <h1 class="text-2xl font-semibold text-stone-900 mb-2">Welcome back</h1>
+                <p class="text-stone-600 text-sm">Enter your credentials to access your account</p>
+            </div>
+
+            <!-- Toggle Buttons -->
+            <div class="flex bg-stone-100 rounded-lg p-1 mb-6">
+                <button id="login-tab" class="flex-1 py-2 px-4 text-sm font-medium rounded-md transition-all duration-200 bg-white text-stone-900 shadow-sm">Sign In</button>
+                <button id="register-tab" class="flex-1 py-2 px-4 text-sm font-medium rounded-md transition-all duration-200 text-stone-600 hover:text-stone-900">Sign Up</button>
+            </div>
+
+            <!-- Login Form -->
+            <form id="login-form" class="space-y-4">
+                <div class="space-y-2">
+                    <label for="login-email" class="text-sm font-medium text-stone-700">Email</label>
+                    <input id="login-email" name="email" type="email" required placeholder="Enter your email" class="w-full px-3 py-2 border border-stone-300 rounded-md text-sm focus:outline-none focus:ring-2 focus:ring-black">
+                </div>
+                <div class="space-y-2">
+                    <label for="login-password" class="text-sm font-medium text-stone-700">Password</label>
+                    <div class="relative">
+                        <input id="login-password" name="password" type="password" required placeholder="Enter your password" class="w-full px-3 py-2 border border-stone-300 rounded-md text-sm focus:outline-none focus:ring-2 focus:ring-black">
+                        <button type="button" id="toggle-login-password" class="absolute right-3 top-1/2 transform -translate-y-1/2 text-stone-400 hover:text-stone-600">
+                            <i class="fas fa-eye text-sm"></i>
+                        </button>
+                    </div>
+                </div>
+                <button type="submit" class="w-full bg-black text-white py-2 px-4 rounded-md text-sm font-medium hover:bg-stone-800">
+                    <span class="flex items-center justify-center"><i class="fas fa-sign-in-alt mr-2"></i>Sign In</span>
+                </button>
+            </form>
+
+            <!-- Register Form -->
+            <form id="register-form" class="space-y-4 hidden">
+                <div class="space-y-2">
+                    <label for="register-name" class="text-sm font-medium text-stone-700">Full Name</label>
+                    <input id="register-name" name="name" type="text" required placeholder="Enter your full name" class="w-full px-3 py-2 border border-stone-300 rounded-md text-sm focus:outline-none focus:ring-2 focus:ring-black">
+                </div>
+                <div class="space-y-2">
+                    <label for="register-username" class="text-sm font-medium text-stone-700">Username</label>
+                    <input id="register-username" name="username" type="text" required placeholder="Choose a username" class="w-full px-3 py-2 border border-stone-300 rounded-md text-sm focus:outline-none focus:ring-2 focus:ring-black">
+                </div>
+                <div class="space-y-2">
+                    <label for="register-email" class="text-sm font-medium text-stone-700">Email</label>
+                    <input id="register-email" name="email" type="email" required placeholder="Enter your email" class="w-full px-3 py-2 border border-stone-300 rounded-md text-sm focus:outline-none focus:ring-2 focus:ring-black">
+                </div>
+                <div class="space-y-2">
+                    <label for="register-role" class="text-sm font-medium text-stone-700">Role</label>
+                    <select id="register-role" name="role" class="w-full px-3 py-2 border border-stone-300 rounded-md text-sm focus:outline-none focus:ring-2 focus:ring-black">
+                        <option value="user">User</option>
+                        <option value="admin">Admin</option>
+                    </select>
+                </div>
+                <div class="space-y-2">
+                    <label for="register-password" class="text-sm font-medium text-stone-700">Password</label>
+                    <div class="relative">
+                        <input id="register-password" name="password" type="password" required placeholder="Create a password" class="w-full px-3 py-2 border border-stone-300 rounded-md text-sm focus:outline-none focus:ring-2 focus:ring-black">
+                        <button type="button" id="toggle-register-password" class="absolute right-3 top-1/2 transform -translate-y-1/2 text-stone-400 hover:text-stone-600">
+                            <i class="fas fa-eye text-sm"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="space-y-2">
+                    <label for="confirm-password" class="text-sm font-medium text-stone-700">Confirm Password</label>
+                    <input id="confirm-password" name="confirmPassword" type="password" required placeholder="Confirm your password" class="w-full px-3 py-2 border border-stone-300 rounded-md text-sm focus:outline-none focus:ring-2 focus:ring-black">
+                </div>
+                <button type="submit" class="w-full bg-black text-white py-2 px-4 rounded-md text-sm font-medium hover:bg-stone-800">
+                    <span class="flex items-center justify-center"><i class="fas fa-user-plus mr-2"></i>Create Account</span>
+                </button>
+            </form>
+
+        </div>
+    </div>
+
+    <!-- Toast & Loading -->
+    <div id="toast" class="fixed top-4 right-4 z-50 hidden"></div>
+    <div id="loading-overlay" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 hidden">
+        <div class="bg-white rounded-lg p-6 flex items-center space-x-3">
+            <div class="animate-spin rounded-full h-6 w-6 border-b-2 border-black"></div>
+            <span class="text-stone-900 font-medium">Processing...</span>
+        </div>
+    </div>
+
+    <script>
+        // Tab switch
+        const loginTab = document.getElementById('login-tab');
+        const registerTab = document.getElementById('register-tab');
+        const loginForm = document.getElementById('login-form');
+        const registerForm = document.getElementById('register-form');
+
+        loginTab.addEventListener('click', () => switchTab('login'));
+        registerTab.addEventListener('click', () => switchTab('register'));
+
+        function switchTab(tab) {
+            if (tab === 'login') {
+                loginForm.classList.remove('hidden');
+                registerForm.classList.add('hidden');
+                loginTab.classList.add('bg-white', 'text-stone-900', 'shadow-sm');
+                loginTab.classList.remove('text-stone-600');
+                registerTab.classList.add('text-stone-600');
+                registerTab.classList.remove('bg-white', 'text-stone-900', 'shadow-sm');
+            } else {
+                registerForm.classList.remove('hidden');
+                loginForm.classList.add('hidden');
+                registerTab.classList.add('bg-white', 'text-stone-900', 'shadow-sm');
+                registerTab.classList.remove('text-stone-600');
+                loginTab.classList.add('text-stone-600');
+                loginTab.classList.remove('bg-white', 'text-stone-900', 'shadow-sm');
+            }
+        }
+
+        // Toggle password
+        const toggleLogin = document.getElementById('toggle-login-password');
+        const toggleRegister = document.getElementById('toggle-register-password');
+        const loginPassword = document.getElementById('login-password');
+        const registerPassword = document.getElementById('register-password');
+        toggleLogin.addEventListener('click', () => {
+            togglePassword(loginPassword, toggleLogin);
+        });
+        toggleRegister.addEventListener('click', () => {
+            togglePassword(registerPassword, toggleRegister);
+        });
+
+        function togglePassword(input, button) {
+            const icon = button.querySelector('i');
+            if (input.type === 'password') {
+                input.type = 'text';
+                icon.classList.replace('fa-eye', 'fa-eye-slash');
+            } else {
+                input.type = 'password';
+                icon.classList.replace('fa-eye-slash', 'fa-eye');
+            }
+        }
+
+        // Toast and loading
+        const toast = document.getElementById('toast');
+        const loading = document.getElementById('loading-overlay');
+
+        function showToast(message, type = 'success') {
+            toast.innerHTML = `<div class="bg-white border rounded-lg shadow-lg p-4 max-w-sm ${type==='error'?'border-red-500':'border-green-500'}">${message}</div>`;
+            toast.classList.remove('hidden');
+            setTimeout(() => toast.classList.add('hidden'), 3000);
+        }
+
+        function showLoading(show = true) {
+            if (show) loading.classList.remove('hidden');
+            else loading.classList.add('hidden');
+        }
+
+        // Login submit
+        loginForm.addEventListener('submit', async(e) => {
+            e.preventDefault();
+            showLoading(true);
+            const data = {
+                email: loginForm.email.value,
+                password: loginForm.password.value
+            };
+            try {
+                const res = await fetch('/auth/login', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(data),
+                    credentials: 'include'
+                });
+                const result = await res.json();
+                if (res.ok) {
+                    showToast('Login success!');
+                    setTimeout(() => {
+                        window.location.href = result.user.role === 'admin' ? '/admin' : '/user';
+                    }, 1000);
+                } else showToast(result.error || 'Login failed', 'error');
+            } catch (e) {
+                showToast('Network error', 'error');
+            } finally {
+                showLoading(false);
+            }
+        });
+
+        // Register submit
+        registerForm.addEventListener('submit', async(e) => {
+            e.preventDefault();
+            if (registerForm.password.value !== registerForm.confirmPassword.value) {
+                showToast('Passwords do not match', 'error');
+                return;
+            }
+            showLoading(true);
+            const data = {
+                name: registerForm.name.value,
+                username: registerForm.username.value,
+                email: registerForm.email.value,
+                password: registerForm.password.value,
+                role: registerForm.role.value
+            };
+            try {
+                const res = await fetch('/auth/register', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(data),
+                    credentials: 'include'
+                });
+                const result = await res.json();
+                if (res.ok) {
+                    showToast('Account created!');
+                    setTimeout(() => {
+                        window.location.href = result.user.role === 'admin' ? '/admin' : '/user';
+                    }, 1000);
+                } else showToast(result.error || 'Registration failed', 'error');
+            } catch (e) {
+                showToast('Network error', 'error');
+            } finally {
+                showLoading(false);
+            }
+        });
+    </script>
+</body>
+
+</html>
